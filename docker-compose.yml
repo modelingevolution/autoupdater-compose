@@ -23,7 +23,6 @@ services:
       - SshUser=${SSH_USER:-deploy}
       - SshAuthMethod=PrivateKey
       - SshKeyPath=/data/ssh/id_rsa
-      
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
       interval: 30s
